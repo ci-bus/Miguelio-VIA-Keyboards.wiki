@@ -35,21 +35,21 @@ NOTA: Estas posiciones de memorias quedan libre para cada layer, se utilizan las
 En una posición de memoria de una key se puede guardar dos números de 8 bits (números entre 0 y 255) se defines los siguientes para los estilos:
 
 1. 
-```json
+```javascript
 [255, numero_keycaps_style] 
 ```
 255 indica que hay una configuración de estilos, numero_keycaps_style corresponde al index del listado de estilos de keycaps
 
 2. 
-```json
+```javascript
 [case_color_red, case_color_green]
 ```
 3. 
-```json
+```javascript
 [case_color_blue, plate_color_red]
 ```
 4. 
-```json
+```javascript
 [plate_color_green, plate_color_blue]
 ```
 case_color se usa para el color de la carcasa y plate_color para el color del plate
