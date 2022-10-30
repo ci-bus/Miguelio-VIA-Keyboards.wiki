@@ -14,7 +14,7 @@ NOTA: Los teclados octogonales con todas las teclas de 1u serán los menos compa
 
 ## Optimización
 
-Para no tener que estar buscando esos puntos de memoria libres cada vez que se conecta un teclado y dado que estos dependerán del layout que se esta utilizando lo que se hace es identificar esa memoria libre.
+Para no tener que estar buscando esos puntos de memoria libres cada vez que se añade soporte para un teclado y dado que estos dependerán del layout que se esta utilizando lo que se hace es identificar esa memoria libre.
 
 Estas posiciones de memorias están definidas por dos números `[numero_de_fila, numero_de_columna]` y se guardan en el archivo json de las definiciones con el nombre de `freeSpaceMatrix` ejemplo de una PCB 60%:
 ```json
