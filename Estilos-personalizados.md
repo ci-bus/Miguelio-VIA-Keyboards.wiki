@@ -8,7 +8,7 @@ En un primer intento por guardar esta configuración se pensó en usar el espaci
 
 ## Solución propuesta
 
-La mayoría de teclados tienen **posiciones de la matrix sin uso**, por ejemplo en la ultima fila que tienen menos teclas, por ello se decidió utilizar esas posiciones de memoria sin uso **para guardar la configuración de estilos** y que no se pierdan si se conecta a otro ordenador o se reinstala el software.
+La mayoría de teclados tienen **posiciones de la matriz sin uso**, por ejemplo en la ultima fila que tienen menos teclas, por ello se decidió utilizar esas posiciones de memoria sin uso **para guardar la configuración de estilos** y que no se pierdan si se conecta a otro ordenador o se reinstala el software.
 
 NOTA: Los teclados octogonales con todas las teclas de 1u serán los menos compatibles.
 
@@ -26,7 +26,7 @@ Estas posiciones de memorias están definidas por dos números `[numero_de_fila,
 ]
 ```
 
-Se puede observar cómo las posiciones de memoria libres encontradas se deben a la tecla Tab, Caps Lock y teclas de la última fila como la barra espaciadora que son mas grandes y por tanto no se ha necesitado usar esos posiciones de la matrix en el diseño de la PCB.
+Se puede observar cómo las posiciones de memoria libres encontradas se deben a la tecla Tab, Caps Lock y teclas de la última fila como la barra espaciadora que son mas grandes y por tanto no se ha necesitado usar esas posiciones de la matriz en el diseño de la PCB.
 
 NOTA: Estas posiciones de memorias quedan libre para cada layer, se utilizan las posiciones desde el primer layer hacia el ultimo hasta copar las necesidades.
 
