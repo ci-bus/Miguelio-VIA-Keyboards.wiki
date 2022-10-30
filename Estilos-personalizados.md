@@ -1,4 +1,4 @@
-# Intro
+## Intro
 
 Es posible personalizar los estilos cuando visualizamos nuestro teclado en Miguelio VIA, esta configuración se guarda parcialmente en el teclado del mismo modo que se guarda la configuración de teclas.
 
@@ -6,13 +6,13 @@ Es posible personalizar los estilos cuando visualizamos nuestro teclado en Migue
 
 En un primer intento por guardar esta configuración se pensó en usar el espacio posterior a la configuración de teclas, por ejemplo si el teclado tiene 4 layers la configuración se guardaría en un quito layer, pero el actual código de via.c de QMK no permite esto.
 
-### Solución propuesta
+## Solución propuesta
 
 La mayoría de teclados tienen **posiciones de la matrix sin uso**, por ejemplo en la ultima fila que tienen menos teclas, por ello se decidió utilizar esas posiciones de memoria sin uso **para guardar la configuración de estilos** y que no se pierdan si se conecta a otro ordenador o se reinstala el software.
 
 NOTA: Los teclados octogonales con todas las teclas de 1u serán los menos compatibles.
 
-### Optimización
+## Optimización
 
 Para no tener que estar buscando esos puntos de memoria libres cada vez que se conecta un teclado y dado que estos dependerán del layout que se esta utilizando lo que se hace es identificar esa memoria libre.
 
@@ -56,6 +56,6 @@ case_color se usa para el color de la carcasa y plate_color para el color del pl
 
 ### Datos adicionales
 
-También se podrán almacenar estilos en los archivos json de definiciones, estos se alojan dentro de la carpeta `dist/assets/keyboards/` pudiendo configurarse colores por cada key, padding de la case, imagen de fondo e imagen de la case.
+También se podrán almacenar estilos en los archivos json de definiciones, estos se alojan dentro de la carpeta `dist/assets/keyboards/` pudiendo configurarse padding de la case, imagen de fondo e imagen de la case (en construcción).
 
 
