@@ -4,7 +4,7 @@ Es posible personalizar los estilos cuando visualizamos nuestro teclado en Migue
 
 ## Dificultad
 
-En un primer intento por guardar esta configuración se pensó en usar el espacio posterior a la configuración de teclas, por ejemplo si el teclado tiene 4 layers la configuración se guardaría en un quito layer, pero el actual código de via.c de QMK no permite esto.
+En un primer intento por guardar esta configuración se pensó en usar el espacio posterior a la configuración de teclas, por ejemplo si el teclado tiene 4 layers la configuración se guardaría en un quinto layer, pero el actual código en via.c de QMK no permite esto.
 
 ## Solución propuesta
 
