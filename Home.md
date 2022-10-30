@@ -6,5 +6,5 @@ Este software es compatible con casi todos los teclados que soportan [QMK firmwa
 
 ## Apartados
 
-### [Archivos de soporte json](https://github.com/ci-bus/Miguelio-VIA-Keyboards/wiki/Archivos-de-soporte-json)
-### [Información estilos personalizados](https://github.com/ci-bus/Miguelio-VIA-Keyboards/wiki/Estilos-personalizados)
+- [Archivos de soporte json](https://github.com/ci-bus/Miguelio-VIA-Keyboards/wiki/Archivos-de-soporte-json)
+- [Información estilos personalizados](https://github.com/ci-bus/Miguelio-VIA-Keyboards/wiki/Estilos-personalizados)
