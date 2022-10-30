@@ -1,4 +1,4 @@
-# Definiciones
+## Intro
 
 En este apartado se muestra como crear un archivo json con el que podamos agregar soporte a nuestros teclados con firmware QMK y VIA_ENABLE activo
 
