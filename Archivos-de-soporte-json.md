@@ -8,7 +8,7 @@ En este apartado se muestra como crear un archivo json con el que podamos agrega
 3. Las posiciones físicas de la tecla `y, x` no siempre equivalen a la posición de la matriz `matrix: [fila, columna]`
 4. Los valores vendorId y productId se pueden encontrar en el archivo qmk_firmware/keyboards/tu_teclado/config.h
 5. La primera posición de la tecla y la matriz empieza por el número 0
-6. Por defecto el tamaños de las teclas es de 1 unidad en anchura y altura
+6. Por defecto el tamaño de las teclas es de 1 unidad en anchura y altura
 7. La anchura de la tecla se cambia con la letra `w`
 8. La altura de la tecla se cambia con la letra `h`
 9. Se pueden especificar propiedades [transform de CSS](https://www.w3schools.com/CSSREF/css3_pr_transform.php) con la letra `t`
