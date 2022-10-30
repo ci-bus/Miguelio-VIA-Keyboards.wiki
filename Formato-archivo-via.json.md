@@ -17,13 +17,13 @@ En este apartado se muestra como crear un archivo json con el que podamos agrega
 
 ### Ejemplo básico para un trackpad de 3 filas y 2 columnas
 
- ---- ----
+` ---- ----
 | 1  | 2  |
  ---- ----
 | 3  | 4  |
  ---- ----
 | Enter   |
- ---------
+ ---------`
 
 ```json
 {
@@ -67,5 +67,5 @@ En este apartado se muestra como crear un archivo json con el que podamos agrega
 }
 ```
 
-NOTA: Fíjese, queda libre la posición de la matriz [2, 1], esto se debe a que la tercera fila tiene una tecla el doble de grande.
+NOTA: Fíjese, queda libre la posición de la matriz `[2, 1]`, esto se debe a que la tercera fila tiene una tecla el doble de grande.
 
