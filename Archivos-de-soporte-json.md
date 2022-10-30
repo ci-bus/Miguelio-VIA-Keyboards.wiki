@@ -1,6 +1,6 @@
 ## Intro
 
-En este apartado se muestra como crear un archivo json con el que podamos agregar soporte a nuestros teclados con firmware QMK y VIA_ENABLE activo
+En este apartado se muestra como crear un archivo json con el que podamos agregar soporte a nuestros teclados con firmware QMK y VIA_ENABLE activo.
 
 ## Información básica
 1. Cada tecla usa una posición de la matriz, esto se define en fila y columna
