@@ -31,7 +31,7 @@ Teclado numérico de 3 filas y 2 columnas
 ```json
 {
   "name": "Miguelio Pad",
-  "vendorId": "0x5241",
+  "vendorId": "0x4d47",
   "productId": "0x0001",
   "matrix_size": {
     "rows": 3,
