@@ -1,4 +1,4 @@
-# Definiciones para la creación de archivos de soporte json
+# Definiciones
 
 En este apartado se muestra como crear un archivo json con el que podamos agregar soporte a nuestros teclados con firmware QMK y VIA_ENABLE activo
 
@@ -14,7 +14,9 @@ En este apartado se muestra como crear un archivo json con el que podamos agrega
 9. Se pueden especificar propiedades [transform de CSS](https://www.w3schools.com/CSSREF/css3_pr_transform.php) con la letra `t`
 10. Estas definiciones son similares a las utilizadas por VIA [Link aquí](https://www.caniusevia.com/docs/simple)
 
-### Ejemplo básico para un trackpad de 3 filas y 2 columnas
+### Ejemplo básico
+
+Teclado numérico de 3 filas y 2 columnas
 
 ```
  ---- ----
@@ -64,7 +66,9 @@ En este apartado se muestra como crear un archivo json con el que podamos agrega
 
 NOTA: Fíjese, queda libre la posición de la matriz `[2, 1]`, esto se debe a que la tercera fila tiene una tecla el doble de grande.
 
-### Iluminación RGB underglow y Backlight
+### Iluminación
+
+RGB underglow y Backlight
 
 ```json
 {
