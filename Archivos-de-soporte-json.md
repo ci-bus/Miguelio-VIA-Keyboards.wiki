@@ -68,7 +68,7 @@ NOTA: Queda libre la posición de la matriz `[2, 1]`, esto se debe a que la terc
 
 ## Iluminación
 
-RGB underglow y Backlight
+RGB underglow y backlight
 
 ```json
 {
