@@ -64,7 +64,7 @@ Teclado numérico de 3 filas y 2 columnas
 }
 ```
 
-NOTA: Fíjese, queda libre la posición de la matriz `[2, 1]`, esto se debe a que la tercera fila tiene una tecla el doble de grande.
+NOTA: Queda libre la posición de la matriz `[2, 1]`, esto se debe a que la tercera fila tiene una tecla el doble de grande.
 
 ## Iluminación
 
